@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ContentOps logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B44FF"/>
+      <stop offset="100%" stop-color="#3D2FBD"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- stacked content lines -->
+  <rect x="128" y="148" width="256" height="28" rx="8" fill="#ffffff" opacity="0.95"/>
+  <rect x="128" y="196" width="220" height="28" rx="8" fill="#ffffff" opacity="0.82"/>
+  <rect x="128" y="244" width="184" height="28" rx="8" fill="#ffffff" opacity="0.68"/>
+  <!-- rollback arc -->
+  <path
+    d="M 328 300 A 52 52 0 0 1 276 352"
+    fill="none"
+    stroke="#7CF0C4"
+    stroke-width="20"
+    stroke-linecap="round"
+  />
+  <polygon points="268,336 276,352 292,344" fill="#7CF0C4"/>
+  <!-- CO monogram -->
+  <text
+    x="256"
+    y="448"
+    text-anchor="middle"
+    font-family="Segoe UI, system-ui, -apple-system, sans-serif"
+    font-size="88"
+    font-weight="700"
+    fill="#ffffff"
+    letter-spacing="-2"
+  >CO</text>
+</svg>
