@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_ops_operation_templates",
+  "info": { "singularName": "operation-template", "pluralName": "operation-templates", "displayName": "ContentOps Operation Template" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "operationType": { "type": "enumeration", "enum": ["FIND_REPLACE", "BULK_SET", "CSV_IMPORT", "RELATION_SET", "MEDIA_SET"], "required": true },
+    "contentTypeUid": { "type": "string", "required": true },
+    "localeScope": { "type": "string", "default": "en" },
+    "statusScope": { "type": "enumeration", "enum": ["draft", "published"], "default": "draft" },
+    "fieldPath": { "type": "string", "required": true },
+    "filter": { "type": "json" },
+    "parameters": { "type": "json" },
+    "adminUserId": { "type": "integer" }
+  }
+}

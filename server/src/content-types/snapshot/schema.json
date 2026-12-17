@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_ops_snapshots",
+  "info": { "singularName": "snapshot", "pluralName": "snapshots", "displayName": "ContentOps Snapshot" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "operationItem": { "type": "relation", "relation": "oneToOne", "target": "plugin::content-ops.operation-item", "inversedBy": "snapshot" },
+    "contentTypeUid": { "type": "string", "required": true },
+    "targetDocumentId": { "type": "string", "required": true },
+    "locale": { "type": "string", "required": true },
+    "ciphertext": { "type": "text", "required": true },
+    "iv": { "type": "string", "required": true },
+    "authTag": { "type": "string", "required": true },
+    "keyVersion": { "type": "integer", "default": 1 },
+    "expiresAt": { "type": "datetime", "required": true }
+  }
+}

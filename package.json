@@ -1,0 +1,104 @@
+{
+  "name": "strapi-plugin-content-ops",
+  "version": "1.0.0",
+  "description": "Strapi 5 bulk find-and-replace with full preview diff CSV, Blocks/DZ support, encrypted rollback, templates & schedules.",
+  "license": "MIT",
+  "author": {
+    "name": "Mohd Waseem"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohdWaseem789/strapi-plugin-content-ops.git"
+  },
+  "homepage": "https://github.com/MohdWaseem789/strapi-plugin-content-ops#readme",
+  "bugs": {
+    "url": "https://github.com/MohdWaseem789/strapi-plugin-content-ops/issues"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./strapi-admin": {
+      "source": "./admin/src/index.js",
+      "import": "./dist/admin/index.mjs",
+      "require": "./dist/admin/index.js",
+      "default": "./dist/admin/index.js"
+    },
+    "./strapi-server": {
+      "source": "./server/src/index.js",
+      "import": "./server/src/index.js",
+      "require": "./server/src/index.js",
+      "default": "./server/src/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "server",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prebuild": "node ./scripts/backup-server-src.mjs",
+    "build": "strapi-plugin build",
+    "postbuild": "node ./scripts/restore-server-src.mjs",
+    "verify": "strapi-plugin verify",
+    "watch": "strapi-plugin watch",
+    "watch:link": "strapi-plugin watch:link",
+    "test": "node --test server/tests/**/*.test.js"
+  },
+  "strapi": {
+    "name": "content-ops",
+    "displayName": "ContentOps",
+    "description": "Preview-first bulk content updates with snapshots, rollback, and approval guardrails for Strapi 5",
+    "kind": "plugin"
+  },
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "strapi5",
+    "bulk-edit",
+    "bulk-update",
+    "find-replace",
+    "find-and-replace",
+    "content-operations",
+    "content-manager",
+    "rollback",
+    "audit",
+    "i18n",
+    "dynamic-zone",
+    "blocks",
+    "preview",
+    "compliance",
+    "rebrand",
+    "templates",
+    "scheduled",
+    "partial-rollback",
+    "content-ops"
+  ],
+  "peerDependencies": {
+    "@strapi/admin": "^5.0.0",
+    "@strapi/design-system": "^2.0.0",
+    "@strapi/icons": "^2.0.0",
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-intl": "^6.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@strapi/admin": "5.64.0",
+    "@strapi/design-system": "^2.0.0",
+    "@strapi/icons": "^2.0.0",
+    "@strapi/sdk-plugin": "^6.1.1",
+    "@strapi/strapi": "5.64.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-intl": "^6.6.2",
+    "react-router-dom": "^6.30.0",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  }
+}

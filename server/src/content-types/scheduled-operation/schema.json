@@ -1,0 +1,16 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_ops_scheduled_operations",
+  "info": { "singularName": "scheduled-operation", "pluralName": "scheduled-operations", "displayName": "ContentOps Scheduled Operation" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "runAt": { "type": "datetime", "required": true },
+    "cronRule": { "type": "string" },
+    "status": { "type": "enumeration", "enum": ["pending", "running", "completed", "failed", "cancelled"], "default": "pending" },
+    "lastOperationPublicId": { "type": "string" },
+    "planPayload": { "type": "json", "required": true },
+    "adminUserId": { "type": "integer", "required": true }
+  }
+}

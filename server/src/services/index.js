@@ -1,0 +1,26 @@
+'use strict';
+
+module.exports = {
+  schemaAllowlist: require('./schema-allowlist'),
+  queryValidator: require('./query-validator'),
+  audit: require('./audit'),
+  permissionBridge: require('./permission-bridge'),
+  planner: require('./planner'),
+  snapshot: require('./snapshot'),
+  preview: require('./preview'),
+  operation: require('./operation'),
+  executor: require('./executor'),
+  rollback: require('./rollback'),
+  jobRunner: require('./job-runner'),
+  rateLimit: require('./rate-limit'),
+  explore: require('./explore'),
+  csv: require('./csv'),
+  template: require('./template'),
+  schedule: require('./schedule'),
+  operationPayload: require('./operation-payload'),
+  relationValidator: require('./relation-validator'),
+  operationWorkflow: require('./operation-workflow'),
+  documentFetch: require('./document-fetch'),
+  reporting: require('./reporting'),
+  mediaValidator: require('./media-validator'),
+};

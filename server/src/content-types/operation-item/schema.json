@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_ops_operation_items",
+  "info": { "singularName": "operation-item", "pluralName": "operation-items", "displayName": "ContentOps Operation Item" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "operation": { "type": "relation", "relation": "manyToOne", "target": "plugin::content-ops.operation", "inversedBy": "items" },
+    "targetDocumentId": { "type": "string", "required": true },
+    "locale": { "type": "string", "required": true },
+    "batchIndex": { "type": "integer", "default": 0 },
+    "itemStatus": { "type": "enumeration", "enum": ["pending", "success", "failed", "skipped", "rolled_back"], "default": "pending", "required": true },
+    "errorCode": { "type": "string" },
+    "errorMessage": { "type": "text" },
+    "sourceUpdatedAt": { "type": "string" },
+    "appliedUpdatedAt": { "type": "string" },
+    "snapshot": { "type": "relation", "relation": "oneToOne", "target": "plugin::content-ops.snapshot", "mappedBy": "operationItem" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_ops_audit_events",
+  "info": { "singularName": "audit-event", "pluralName": "audit-events", "displayName": "ContentOps Audit Event" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "operation": { "type": "relation", "relation": "manyToOne", "target": "plugin::content-ops.operation", "inversedBy": "auditEvents" },
+    "eventType": { "type": "string", "required": true },
+    "adminUserId": { "type": "integer", "required": true },
+    "metadata": { "type": "json" },
+    "ip": { "type": "string" }
+  }
+}
