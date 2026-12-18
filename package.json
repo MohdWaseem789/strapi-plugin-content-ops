@@ -32,7 +32,6 @@
   "files": [
     "dist",
     "server",
-    "docs/content-ops-demo.gif",
     "docs/screenshots",
     "README.md",
     "LICENSE"

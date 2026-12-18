@@ -17,9 +17,7 @@ npm install strapi-plugin-content-ops
 
 ---
 
-## See it in action
-
-![ContentOps workflow: operations, content explorer, and templates in Strapi 5](./docs/content-ops-demo.gif)
+## Screenshots
 
 | Operations | Content explorer |
 | --- | --- |
